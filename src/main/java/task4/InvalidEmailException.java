@@ -1,2 +1,7 @@
-package task4;public class InvalidEmailExceprion {
+package task4;
+
+public class InvalidEmailException extends Exception{
+    public InvalidEmailException(String message){
+        super(message);
+    }
 }
